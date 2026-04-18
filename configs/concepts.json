@@ -1,0 +1,27 @@
+{
+  "Arborio": [
+    "short plump",
+    "oval shaped",
+    "chalky white center"
+  ],
+  "Basmati": [
+    "extra long slender",
+    "sharp pointed ends",
+    "needle-like shape"
+  ],
+  "Ipsala": [
+    "large thick",
+    "broad and bulky",
+    "heavy round"
+  ],
+  "Jasmine": [
+    "long translucent",
+    "glossy smooth",
+    "softly rounded ends"
+  ],
+  "Karacadag": [
+    "perfectly round",
+    "very short stubby",
+    "dark amber tint"
+  ]
+}
